@@ -1,0 +1,313 @@
+{"id": "bieu:52#1", "text": "Bông"}
+{"id": "bieu:5201#1", "text": "Xơ bông, chưa chải thô hoặc chưa chải kỹ"}
+{"id": "bieu:520100#1", "text": "Xơ bông, chưa chải thô hoặc chưa chải kỹ"}
+{"id": "bieu:52010000#1", "text": "Xơ bông, chưa chải thô hoặc chưa chải kỹ"}
+{"id": "bieu:5202#1", "text": "Phế liệu bông (kể cả phế liệu sợi và bông tái chế)"}
+{"id": "bieu:520210#1", "text": "- Phế liệu sợi (kể cả phế liệu chỉ)"}
+{"id": "bieu:52021000#1", "text": "- Phế liệu sợi (kể cả phế liệu chỉ)"}
+{"id": "bieu:52029#1", "text": "- Loại khác:"}
+{"id": "bieu:520291#1", "text": "- - Bông tái chế"}
+{"id": "bieu:52029100#1", "text": "- - Bông tái chế"}
+{"id": "bieu:520299#1", "text": "- - Loại khác"}
+{"id": "bieu:52029900#1", "text": "- - Loại khác"}
+{"id": "bieu:5203#1", "text": "Xơ bông, chải thô hoặc chải kỹ"}
+{"id": "bieu:520300#1", "text": "Xơ bông, chải thô hoặc chải kỹ"}
+{"id": "bieu:52030000#1", "text": "Xơ bông, chải thô hoặc chải kỹ"}
+{"id": "bieu:5204#1", "text": "Chỉ khâu làm từ bông, đã hoặc chưa đóng gói để bán lẻ"}
+{"id": "bieu:52041#1", "text": "- Chưa đóng gói để bán lẻ:"}
+{"id": "bieu:520411#1", "text": "- - Có hàm lượng bông chiếm từ 85% trở lên tính theo khối lượng:"}
+{"id": "bieu:52041110#1", "text": "- - - Chưa tẩy trắng"}
+{"id": "bieu:52041190#1", "text": "- - - Loại khác"}
+{"id": "bieu:520419#1", "text": "- - Loại khác"}
+{"id": "bieu:52041900#1", "text": "- - Loại khác"}
+{"id": "bieu:520420#1", "text": "- Đã đóng gói để bán lẻ"}
+{"id": "bieu:52042000#1", "text": "- Đã đóng gói để bán lẻ"}
+{"id": "bieu:5205#1", "text": "Sợi bông (trừ chỉ khâu), có hàm lượng bông chiếm từ 85% trở lên tính theo khối lượng, chưa đóng gói để bán lẻ"}
+{"id": "bieu:52051#1", "text": "- Sợi đơn, làm từ xơ không chải kỹ:"}
+{"id": "bieu:520511#1", "text": "- - Sợi có độ mảnh từ 714,29 decitex trở lên (chi số mét không quá 14)"}
+{"id": "bieu:52051100#1", "text": "- - Sợi có độ mảnh từ 714,29 decitex trở lên (chi số mét không quá 14)"}
+{"id": "bieu:520512#1", "text": "- - Sợi có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét trên 14 đến 43)"}
+{"id": "bieu:52051200#1", "text": "- - Sợi có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét trên 14 đến 43)"}
+{"id": "bieu:520513#1", "text": "- - Sợi có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét trên 43 đến 52)"}
+{"id": "bieu:52051300#1", "text": "- - Sợi có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét trên 43 đến 52)"}
+{"id": "bieu:520514#1", "text": "- - Sợi có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét trên 52 đến 80)"}
+{"id": "bieu:52051400#1", "text": "- - Sợi có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét trên 52 đến 80)"}
+{"id": "bieu:520515#1", "text": "- - Sợi có độ mảnh dưới 125 decitex (chi số mét trên 80)"}
+{"id": "bieu:52051500#1", "text": "- - Sợi có độ mảnh dưới 125 decitex (chi số mét trên 80)"}
+{"id": "bieu:52052#1", "text": "- Sợi đơn, làm từ xơ chải kỹ:"}
+{"id": "bieu:520521#1", "text": "- - Sợi có độ mảnh từ 714,29 decitex trở lên (chi số mét không quá 14)"}
+{"id": "bieu:52052100#1", "text": "- - Sợi có độ mảnh từ 714,29 decitex trở lên (chi số mét không quá 14)"}
+{"id": "bieu:520522#1", "text": "- - Sợi có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét trên 14 đến 43)"}
+{"id": "bieu:52052200#1", "text": "- - Sợi có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét trên 14 đến 43)"}
+{"id": "bieu:520523#1", "text": "- - Sợi có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét trên 43 đến 52)"}
+{"id": "bieu:52052300#1", "text": "- - Sợi có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét trên 43 đến 52)"}
+{"id": "bieu:520524#1", "text": "- - Sợi có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét trên 52 đến 80)"}
+{"id": "bieu:52052400#1", "text": "- - Sợi có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét trên 52 đến 80)"}
+{"id": "bieu:520526#1", "text": "- - Sợi có độ mảnh từ 106,38 decitex đến dưới 125 decitex (chi số mét trên 80 đến 94)"}
+{"id": "bieu:52052600#1", "text": "- - Sợi có độ mảnh từ 106,38 decitex đến dưới 125 decitex (chi số mét trên 80 đến 94)"}
+{"id": "bieu:520527#1", "text": "- - Sợi có độ mảnh từ 83,33 decitex đến dưới 106,38 decitex (chi số mét trên 94 đến 120)"}
+{"id": "bieu:52052700#1", "text": "- - Sợi có độ mảnh từ 83,33 decitex đến dưới 106,38 decitex (chi số mét trên 94 đến 120)"}
+{"id": "bieu:520528#1", "text": "- - Sợi có độ mảnh dưới 83,33 decitex (chi số mét trên 120)"}
+{"id": "bieu:52052800#1", "text": "- - Sợi có độ mảnh dưới 83,33 decitex (chi số mét trên 120)"}
+{"id": "bieu:52053#1", "text": "- Sợi xe (folded) hoặc sợi cáp, làm từ xơ không chải kỹ:"}
+{"id": "bieu:520531#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 714,29 decitex trở lên (chi số mét sợi đơn không quá 14)"}
+{"id": "bieu:52053100#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 714,29 decitex trở lên (chi số mét sợi đơn không quá 14)"}
+{"id": "bieu:520532#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét sợi đơn trên 14 đến 43)"}
+{"id": "bieu:52053200#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét sợi đơn trên 14 đến 43)"}
+{"id": "bieu:520533#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét sợi đơn trên 43 đến 52)"}
+{"id": "bieu:52053300#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét sợi đơn trên 43 đến 52)"}
+{"id": "bieu:520534#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét sợi đơn trên 52 đến 80)"}
+{"id": "bieu:52053400#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét sợi đơn trên 52 đến 80)"}
+{"id": "bieu:520535#1", "text": "- - Từ mỗi sợi đơn có độ mảnh dưới 125 decitex (chi số mét sợi đơn trên 80)"}
+{"id": "bieu:52053500#1", "text": "- - Từ mỗi sợi đơn có độ mảnh dưới 125 decitex (chi số mét sợi đơn trên 80)"}
+{"id": "bieu:52054#1", "text": "- Sợi xe (folded) hoặc sợi cáp, từ xơ chải kỹ:"}
+{"id": "bieu:520541#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 714,29 decitex trở lên (chi số mét sợi đơn không quá 14)"}
+{"id": "bieu:52054100#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 714,29 decitex trở lên (chi số mét sợi đơn không quá 14)"}
+{"id": "bieu:520542#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét sợi đơn trên 14 đến 43)"}
+{"id": "bieu:52054200#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét sợi đơn trên 14 đến 43)"}
+{"id": "bieu:520543#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét sợi đơn trên 43 đến 52)"}
+{"id": "bieu:52054300#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét sợi đơn trên 43 đến 52)"}
+{"id": "bieu:520544#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét sợi đơn trên 52 đến 80)"}
+{"id": "bieu:52054400#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét sợi đơn trên 52 đến 80)"}
+{"id": "bieu:520546#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 106,38 decitex đến dưới 125 decitex (chi số mét sợi đơn trên 80 đến 94)"}
+{"id": "bieu:52054600#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 106,38 decitex đến dưới 125 decitex (chi số mét sợi đơn trên 80 đến 94)"}
+{"id": "bieu:520547#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 83,33 decitex đến dưới 106,38 decitex (chi số mét sợi đơn trên 94 đến 120)"}
+{"id": "bieu:52054700#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 83,33 decitex đến dưới 106,38 decitex (chi số mét sợi đơn trên 94 đến 120)"}
+{"id": "bieu:520548#1", "text": "- - Từ mỗi sợi đơn có độ mảnh dưới 83,33 decitex (chi số mét sợi đơn trên 120)"}
+{"id": "bieu:52054800#1", "text": "- - Từ mỗi sợi đơn có độ mảnh dưới 83,33 decitex (chi số mét sợi đơn trên 120)"}
+{"id": "bieu:5206#1", "text": "Sợi bông (trừ chỉ khâu), có hàm lượng bông chiếm dưới 85% tính theo khối lượng, chưa đóng gói để bán lẻ"}
+{"id": "bieu:52061#1", "text": "- Sợi đơn, làm từ xơ không chải kỹ:"}
+{"id": "bieu:520611#1", "text": "- - Sợi có độ mảnh từ 714,29 decitex trở lên (chi số mét không quá 14)"}
+{"id": "bieu:52061100#1", "text": "- - Sợi có độ mảnh từ 714,29 decitex trở lên (chi số mét không quá 14)"}
+{"id": "bieu:520612#1", "text": "- - Sợi có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét trên 14 đến 43)"}
+{"id": "bieu:52061200#1", "text": "- - Sợi có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét trên 14 đến 43)"}
+{"id": "bieu:520613#1", "text": "- - Sợi có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét trên 43 đến 52)"}
+{"id": "bieu:52061300#1", "text": "- - Sợi có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét trên 43 đến 52)"}
+{"id": "bieu:520614#1", "text": "- - Sợi có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét trên 52 đến 80)"}
+{"id": "bieu:52061400#1", "text": "- - Sợi có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét trên 52 đến 80)"}
+{"id": "bieu:520615#1", "text": "- - Sợi có độ mảnh dưới 125 decitex (chi số mét trên 80)"}
+{"id": "bieu:52061500#1", "text": "- - Sợi có độ mảnh dưới 125 decitex (chi số mét trên 80)"}
+{"id": "bieu:52062#1", "text": "- Sợi đơn, làm từ xơ chải kỹ:"}
+{"id": "bieu:520621#1", "text": "- - Sợi có độ mảnh từ 714,29 decitex trở lên (chi số mét không quá 14)"}
+{"id": "bieu:52062100#1", "text": "- - Sợi có độ mảnh từ 714,29 decitex trở lên (chi số mét không quá 14)"}
+{"id": "bieu:520622#1", "text": "- - Sợi có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét trên 14 đến 43)"}
+{"id": "bieu:52062200#1", "text": "- - Sợi có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét trên 14 đến 43)"}
+{"id": "bieu:520623#1", "text": "- - Sợi có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét trên 43 đến 52)"}
+{"id": "bieu:52062300#1", "text": "- - Sợi có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét trên 43 đến 52)"}
+{"id": "bieu:520624#1", "text": "- - Sợi có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét trên 52 đến 80)"}
+{"id": "bieu:52062400#1", "text": "- - Sợi có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét trên 52 đến 80)"}
+{"id": "bieu:520625#1", "text": "- - Sợi có độ mảnh dưới 125 decitex (chi số mét trên 80)"}
+{"id": "bieu:52062500#1", "text": "- - Sợi có độ mảnh dưới 125 decitex (chi số mét trên 80)"}
+{"id": "bieu:52063#1", "text": "- Sợi xe (folded) hoặc sợi cáp, làm từ xơ không chải kỹ:"}
+{"id": "bieu:520631#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 714,29 decitex trở lên (chi số mét sợi đơn không quá 14)"}
+{"id": "bieu:52063100#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 714,29 decitex trở lên (chi số mét sợi đơn không quá 14)"}
+{"id": "bieu:520632#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét sợi đơn trên 14 đến 43)"}
+{"id": "bieu:52063200#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét sợi đơn trên 14 đến 43)"}
+{"id": "bieu:520633#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét sợi đơn trên 43 đến 52)"}
+{"id": "bieu:52063300#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét sợi đơn trên 43 đến 52)"}
+{"id": "bieu:520634#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét sợi đơn trên 52 đến 80)"}
+{"id": "bieu:52063400#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét sợi đơn trên 52 đến 80)"}
+{"id": "bieu:520635#1", "text": "- - Từ mỗi sợi đơn có độ mảnh dưới 125 decitex (chi số mét sợi đơn trên 80)"}
+{"id": "bieu:52063500#1", "text": "- - Từ mỗi sợi đơn có độ mảnh dưới 125 decitex (chi số mét sợi đơn trên 80)"}
+{"id": "bieu:52064#1", "text": "- Sợi xe (folded) hoặc sợi cáp, từ xơ chải kỹ:"}
+{"id": "bieu:520641#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 714,29 decitex trở lên (chi số mét sợi đơn không quá 14)"}
+{"id": "bieu:52064100#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 714,29 decitex trở lên (chi số mét sợi đơn không quá 14)"}
+{"id": "bieu:520642#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét sợi đơn trên 14 đến 43)"}
+{"id": "bieu:52064200#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 232,56 decitex đến dưới 714,29 decitex (chi số mét sợi đơn trên 14 đến 43)"}
+{"id": "bieu:520643#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét sợi đơn trên 43 đến 52)"}
+{"id": "bieu:52064300#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 192,31 decitex đến dưới 232,56 decitex (chi số mét sợi đơn trên 43 đến 52)"}
+{"id": "bieu:520644#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét sợi đơn trên 52 đến 80)"}
+{"id": "bieu:52064400#1", "text": "- - Từ mỗi sợi đơn có độ mảnh từ 125 decitex đến dưới 192,31 decitex (chi số mét sợi đơn trên 52 đến 80)"}
+{"id": "bieu:520645#1", "text": "- - Từ mỗi sợi đơn có độ mảnh dưới 125 decitex (chi số mét sợi đơn trên 80)"}
+{"id": "bieu:52064500#1", "text": "- - Từ mỗi sợi đơn có độ mảnh dưới 125 decitex (chi số mét sợi đơn trên 80)"}
+{"id": "bieu:5207#1", "text": "Sợi bông (trừ chỉ khâu) đã đóng gói để bán lẻ"}
+{"id": "bieu:520710#1", "text": "- Có hàm lượng bông chiếm từ 85% trở lên tính theo khối lượng"}
+{"id": "bieu:52071000#1", "text": "- Có hàm lượng bông chiếm từ 85% trở lên tính theo khối lượng"}
+{"id": "bieu:520790#1", "text": "- Loại khác"}
+{"id": "bieu:52079000#1", "text": "- Loại khác"}
+{"id": "bieu:5208#1", "text": "Vải dệt thoi từ bông, có hàm lượng bông chiếm từ 85% trở lên tính theo khối lượng, định lượng không quá 200 g/m2"}
+{"id": "bieu:52081#1", "text": "- Chưa tẩy trắng:"}
+{"id": "bieu:520811#1", "text": "- - Vải vân điểm, định lượng không quá 100 g/m2"}
+{"id": "bieu:52081100#1", "text": "- - Vải vân điểm, định lượng không quá 100 g/m2"}
+{"id": "bieu:520812#1", "text": "- - Vải vân điểm, định lượng trên 100 g/m2"}
+{"id": "bieu:52081200#1", "text": "- - Vải vân điểm, định lượng trên 100 g/m2"}
+{"id": "bieu:520813#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52081300#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:520819#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52081900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52082#1", "text": "- Đã tẩy trắng:"}
+{"id": "bieu:520821#1", "text": "- - Vải vân điểm, định lượng không quá 100 g/m2"}
+{"id": "bieu:52082100#1", "text": "- - Vải vân điểm, định lượng không quá 100 g/m2"}
+{"id": "bieu:520822#1", "text": "- - Vải vân điểm, định lượng trên 100 g/m2"}
+{"id": "bieu:52082200#1", "text": "- - Vải vân điểm, định lượng trên 100 g/m2"}
+{"id": "bieu:520823#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52082300#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:520829#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52082900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52083#1", "text": "- Đã nhuộm:"}
+{"id": "bieu:520831#1", "text": "- - Vải vân điểm, định lượng không quá 100 g/m2:"}
+{"id": "bieu:52083110#1", "text": "- - - Vải voan (Voile)(SEN)"}
+{"id": "bieu:52083190#1", "text": "- - - Loại khác"}
+{"id": "bieu:520832#1", "text": "- - Vải vân điểm, định lượng trên 100 g/m2"}
+{"id": "bieu:52083200#1", "text": "- - Vải vân điểm, định lượng trên 100 g/m2"}
+{"id": "bieu:520833#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52083300#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:520839#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52083900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52084#1", "text": "- Từ các sợi có các màu khác nhau:"}
+{"id": "bieu:520841#1", "text": "- - Vải vân điểm, định lượng không quá 100 g/m2:"}
+{"id": "bieu:52084110#1", "text": "- - - Vải Ikat(SEN)"}
+{"id": "bieu:52084190#1", "text": "- - - Loại khác"}
+{"id": "bieu:520842#1", "text": "- - Vải vân điểm, định lượng trên 100 g/m2:"}
+{"id": "bieu:52084210#1", "text": "- - - Vải Ikat(SEN)"}
+{"id": "bieu:52084290#1", "text": "- - - Loại khác"}
+{"id": "bieu:520843#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52084300#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:520849#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52084900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52085#1", "text": "- Đã in:"}
+{"id": "bieu:520851#1", "text": "- - Vải vân điểm, định lượng không quá 100 g/m2:"}
+{"id": "bieu:52085110#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52085190#1", "text": "- - - Loại khác"}
+{"id": "bieu:520852#1", "text": "- - Vải vân điểm, định lượng trên 100 g/m2:"}
+{"id": "bieu:52085210#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52085290#1", "text": "- - - Loại khác"}
+{"id": "bieu:520859#1", "text": "- - Vải dệt khác:"}
+{"id": "bieu:52085910#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52085920#1", "text": "- - - Loại khác, vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52085990#1", "text": "- - - Loại khác"}
+{"id": "bieu:5209#1", "text": "Vải dệt thoi từ bông, có hàm lượng bông chiếm từ 85% trở lên tính theo khối lượng, định lượng trên 200 g/m2"}
+{"id": "bieu:52091#1", "text": "- Chưa tẩy trắng:"}
+{"id": "bieu:520911#1", "text": "- - Vải vân điểm:"}
+{"id": "bieu:52091110#1", "text": "- - - Vải duck và vải canvas(SEN)"}
+{"id": "bieu:52091190#1", "text": "- - - Loại khác"}
+{"id": "bieu:520912#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52091200#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:520919#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52091900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52092#1", "text": "- Đã tẩy trắng:"}
+{"id": "bieu:520921#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:52092100#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:520922#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52092200#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:520929#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52092900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52093#1", "text": "- Đã nhuộm:"}
+{"id": "bieu:520931#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:52093100#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:520932#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52093200#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:520939#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52093900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52094#1", "text": "- Từ các sợi có các màu khác nhau:"}
+{"id": "bieu:520941#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:52094100#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:520942#1", "text": "- - Vải denim"}
+{"id": "bieu:52094200#1", "text": "- - Vải denim"}
+{"id": "bieu:520943#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi khác, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52094300#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi khác, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:520949#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52094900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52095#1", "text": "- Đã in:"}
+{"id": "bieu:520951#1", "text": "- - Vải vân điểm:"}
+{"id": "bieu:52095110#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52095190#1", "text": "- - - Loại khác"}
+{"id": "bieu:520952#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân:"}
+{"id": "bieu:52095210#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52095290#1", "text": "- - - Loại khác"}
+{"id": "bieu:520959#1", "text": "- - Vải dệt khác:"}
+{"id": "bieu:52095910#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52095990#1", "text": "- - - Loại khác"}
+{"id": "bieu:5210#1", "text": "Vải dệt thoi từ bông, có hàm lượng bông chiếm dưới 85% tính theo khối lượng, pha chủ yếu hoặc pha duy nhất với xơ sợi nhân tạo, có định lượng không quá 200 g/m2"}
+{"id": "bieu:52101#1", "text": "- Chưa tẩy trắng:"}
+{"id": "bieu:521011#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:52101100#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:521019#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52101900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52102#1", "text": "- Đã tẩy trắng:"}
+{"id": "bieu:521021#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:52102100#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:521029#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52102900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52103#1", "text": "- Đã nhuộm:"}
+{"id": "bieu:521031#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:52103100#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:521032#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52103200#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:521039#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52103900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52104#1", "text": "- Từ các sợi có các màu khác nhau:"}
+{"id": "bieu:521041#1", "text": "- - Vải vân điểm:"}
+{"id": "bieu:52104110#1", "text": "- - - Vải Ikat (SEN)"}
+{"id": "bieu:52104190#1", "text": "- - - Loại khác"}
+{"id": "bieu:521049#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52104900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52105#1", "text": "- Đã in:"}
+{"id": "bieu:521051#1", "text": "- - Vải vân điểm:"}
+{"id": "bieu:52105110#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52105190#1", "text": "- - - Loại khác"}
+{"id": "bieu:521059#1", "text": "- - Vải dệt khác:"}
+{"id": "bieu:52105910#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52105990#1", "text": "- - - Loại khác"}
+{"id": "bieu:5211#1", "text": "Vải dệt thoi từ bông, có hàm lượng bông chiếm dưới 85% tính theo khối lượng, pha chủ yếu hoặc pha duy nhất với xơ sợi nhân tạo, có định lượng trên 200 g/m2"}
+{"id": "bieu:52111#1", "text": "- Chưa tẩy trắng:"}
+{"id": "bieu:521111#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:52111100#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:521112#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52111200#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:521119#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52111900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:521120#1", "text": "- Đã tẩy trắng"}
+{"id": "bieu:52112000#1", "text": "- Đã tẩy trắng"}
+{"id": "bieu:52113#1", "text": "- Đã nhuộm:"}
+{"id": "bieu:521131#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:52113100#1", "text": "- - Vải vân điểm"}
+{"id": "bieu:521132#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52113200#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:521139#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52113900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52114#1", "text": "- Từ các sợi có các màu khác nhau:"}
+{"id": "bieu:521141#1", "text": "- - Vải vân điểm:"}
+{"id": "bieu:52114110#1", "text": "- - - Vải Ikat(SEN)"}
+{"id": "bieu:52114190#1", "text": "- - - Loại khác"}
+{"id": "bieu:521142#1", "text": "- - Vải denim"}
+{"id": "bieu:52114200#1", "text": "- - Vải denim"}
+{"id": "bieu:521143#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi khác, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:52114300#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi khác, kể cả vải vân chéo dấu nhân"}
+{"id": "bieu:521149#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52114900#1", "text": "- - Vải dệt khác"}
+{"id": "bieu:52115#1", "text": "- Đã in:"}
+{"id": "bieu:521151#1", "text": "- - Vải vân điểm:"}
+{"id": "bieu:52115110#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52115190#1", "text": "- - - Loại khác"}
+{"id": "bieu:521152#1", "text": "- - Vải vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vải vân chéo dấu nhân:"}
+{"id": "bieu:52115210#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52115290#1", "text": "- - - Loại khác"}
+{"id": "bieu:521159#1", "text": "- - Vải dệt khác:"}
+{"id": "bieu:52115910#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52115990#1", "text": "- - - Loại khác"}
+{"id": "bieu:5212#1", "text": "Vải dệt thoi khác từ bông"}
+{"id": "bieu:52121#1", "text": "- Định lượng không quá 200 g/m2:"}
+{"id": "bieu:521211#1", "text": "- - Chưa tẩy trắng"}
+{"id": "bieu:52121100#1", "text": "- - Chưa tẩy trắng"}
+{"id": "bieu:521212#1", "text": "- - Đã tẩy trắng"}
+{"id": "bieu:52121200#1", "text": "- - Đã tẩy trắng"}
+{"id": "bieu:521213#1", "text": "- - Đã nhuộm"}
+{"id": "bieu:52121300#1", "text": "- - Đã nhuộm"}
+{"id": "bieu:521214#1", "text": "- - Từ các sợi có các màu khác nhau"}
+{"id": "bieu:52121400#1", "text": "- - Từ các sợi có các màu khác nhau"}
+{"id": "bieu:521215#1", "text": "- - Đã in:"}
+{"id": "bieu:52121510#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52121590#1", "text": "- - - Loại khác"}
+{"id": "bieu:52122#1", "text": "- Định lượng trên 200 g/m2:"}
+{"id": "bieu:521221#1", "text": "- - Chưa tẩy trắng"}
+{"id": "bieu:52122100#1", "text": "- - Chưa tẩy trắng"}
+{"id": "bieu:521222#1", "text": "- - Đã tẩy trắng"}
+{"id": "bieu:52122200#1", "text": "- - Đã tẩy trắng"}
+{"id": "bieu:521223#1", "text": "- - Đã nhuộm"}
+{"id": "bieu:52122300#1", "text": "- - Đã nhuộm"}
+{"id": "bieu:521224#1", "text": "- - Từ các sợi có các màu khác nhau"}
+{"id": "bieu:52122400#1", "text": "- - Từ các sợi có các màu khác nhau"}
+{"id": "bieu:521225#1", "text": "- - Đã in:"}
+{"id": "bieu:52122510#1", "text": "- - - Được in bằng phương pháp batik truyền thống (SEN)"}
+{"id": "bieu:52122590#1", "text": "- - - Loại khác"}
